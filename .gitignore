@@ -1,0 +1,9 @@
+@"
+.venv/
+venv/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+.DS_Store
+"@ | Set-Content .gitignore
+model/ipl_score_model.pkl
